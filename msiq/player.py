@@ -5,7 +5,7 @@ for line in open (sys.argv[1]):
     start, duration, freq=map(int, line.split())
     notes.append((start, duration, freq))
 
-sample_rate = 8000
+sample_rate = 44100
 total_ms = max(s + d for s, d, f in notes)
 samples = [0.0] * int(sample_rate * total_ms / 1000)
 
